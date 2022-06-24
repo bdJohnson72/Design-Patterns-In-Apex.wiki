@@ -1,4 +1,3 @@
-# The Factory Method Pattern 
 
 **Intent:**
 To define an interface for creating an object. But we let subclasses decide which class to instantiate. The factory method lets class defer instantiation to a subclass. 
